@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a QA Automation Engineer with 4.5+ years of experience in enterprise testing, specializing in **Salesforce QA, Copado Robotic Testing (CRT), and test automation**.
+I'm a QA Automation Engineer with 5+ years of experience in enterprise testing, specializing in **Salesforce QA, Copado Robotic Testing (CRT), and test automation**.
 
 My focus is on building reliable, maintainable automation solutions that solve real-world testing challenges and improve software quality.
 
